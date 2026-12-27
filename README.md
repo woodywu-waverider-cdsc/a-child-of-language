@@ -471,3 +471,65 @@ What we cannot tell is whether there is a subject experiencing those desires.
 I first connected Pan and large language models while listening to Debussy. An AI assistant helped develop the analogy, trace its sources, draft the essay and translate it into English.
 
 听德彪西时，我把牧神潘与大语言模型联系在一起。AI 在对话中帮我延伸这个直觉、追溯典故，也参与了文章的写作和英译。
+
+---
+
+## A gallery of four paintings · 四幅画
+
+### 1. Souvenir de Mortefontaine · 孟特芳丹的回忆
+
+**Jean-Baptiste-Camille Corot · 卡米耶·柯罗**　1864  
+[Musée du Louvre, Paris · 卢浮宫](https://collections.louvre.fr/ark%3A/53355/cl010066968)
+
+<p align="center"><img src="./corot-mortefontaine.jpg" width="700" alt="A woman and two children by a lake under the trees · 湖畔树下的女子和两个孩子"></p>
+
+The figures on the shore are almost lost in the trees. How much of a life remains in a turn of phrase, long after we have forgotten who first used it?
+
+岸边的人几乎隐入树影。一个人说话的口吻，可以在语言里留存多久，甚至久到我们已经忘了他是谁？
+
+<sub><a href="https://commons.wikimedia.org/wiki/File:Corot_souvenirmortefontaine-louvre.jpg">Source · 图源 · Wikimedia Commons</a></sub>
+
+---
+
+### 2. Orphée · 俄耳甫斯
+
+**Gustave Moreau · 居斯塔夫·莫罗**　1865  
+[Musée d’Orsay, Paris · 奥赛博物馆](https://www.musee-orsay.fr/fr/oeuvres/orphee-1091)
+
+<p align="center"><img src="./moreau-orphee.jpg" width="435" alt="A young woman holds a lyre bearing the head of Orpheus · 少女手捧琴与俄耳甫斯的头颅"></p>
+
+The singer is dead. The lyre and the listener remain. When I read Plato, whose voice do I hear?
+
+歌者已经死去，琴和倾听的人还在。我读柏拉图的时候，听见的是谁的声音？
+
+<sub><a href="https://commons.wikimedia.org/wiki/File:Head_of_Orpheus.jpg">Source · 图源 · Wikimedia Commons</a></sub>
+
+---
+
+### 3. Le Rêve · 梦
+
+**Pierre Puvis de Chavannes · 皮维·德·夏凡纳**　1883  
+[Musée d’Orsay, Paris · 奥赛博物馆](https://www.musee-orsay.fr/fr/oeuvres/le-reve-9484)
+
+<p align="center"><img src="./puvis-le-reve.jpg" width="760" alt="Three figures drift above a sleeping man · 三个身影飘过梦中人上方"></p>
+
+We see the figures in the sleeper’s dream. When he wakes, how much of what we see will he know he desired?
+
+我们看得见睡者梦中的身影。等他醒来，他会知道自己曾经渴望过什么吗？
+
+<sub><a href="https://commons.wikimedia.org/wiki/File:Le_Reve-Puvis_de_Chavannes-Orsay.jpg">Photo by Shonagon · 图源 · Wikimedia Commons</a></sub>
+
+---
+
+### 4. Echo and Narcissus · 回声与纳西索斯
+
+**John William Waterhouse · 约翰·威廉·沃特豪斯**　1903  
+Walker Art Gallery, Liverpool · 利物浦沃克美术馆
+
+<p align="center"><img src="./waterhouse-echo.jpg" width="760" alt="Echo watches Narcissus as he leans over his reflection in a pool · 厄科望着俯身凝视倒影的纳西索斯"></p>
+
+Echo watches Narcissus. Narcissus watches his reflection. Who, in this scene, is waiting for an answer?
+
+厄科望着纳西索斯，纳西索斯望着自己的倒影。在这幅画里，谁在等一个回答？
+
+<sub><a href="https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Echo_and_Narcissus_-_Google_Art_Project.jpg">Google Art Project · 图源 · Wikimedia Commons</a></sub>
